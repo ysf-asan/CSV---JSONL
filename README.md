@@ -1,8 +1,8 @@
-# 🦋 datamorph
+#  datamorph
 
 **datamorph** hızlı, güvenilir ve production-ready bir veri dönüştürme aracıdır. JSONL ve CSV formatları arasında sorunsuz dönüşüm yapar, iç içe JSON yapılarını akıllıca düzleştirir ve otomatik tip çıkarımı yapar.
 
-## ✨ Özellikler
+##  Özellikler
 
 ### 🚀 Yüksek Performans
 - **Paralel işleme** ile maksimum hız
@@ -138,3 +138,4 @@ Bu proje açık kaynak kodludur ve istediğiniz gibi kullanabilirsiniz.
 ---
 
 **datamorph** ile veri dönüşümleriniz artık çok daha hızlı ve sorunsuz! 🚀
+
